@@ -1,0 +1,15 @@
+### Placeholders for PAPI
+***
+### Using PointsCore:
+ - Basic setup
+ - Adding a specific point directly
+ - Using the multiplier
+***
+### Custom Events:
+ - PlayerDamageByEntityEvent
+ - PlayerDamageEntityEvent
+ - PlayerFishingEvent
+ - PlayerHoeBlockEvent
+ - PointsAddedEvent/PointsRemovedEvent
+***
+### Sending a message as PointsCore
