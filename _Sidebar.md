@@ -1,4 +1,4 @@
-### Placeholders for PAPI
+### [Placeholders for PAPI](https://github.com/marcangeloh/PointsCore/wiki/Placeholders-for-PlaceholderAPI-(PAPI))
 ***
 ### Using PointsCore:
  - Basic setup
