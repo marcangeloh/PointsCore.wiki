@@ -12,20 +12,27 @@ public class PlayerDamageByEntityListener implements Listener {
 ```
 
 ### **The Available Events:**
+
 This event checks if a player has taken damage by an Entity:
+
 `PlayerDamageByEntityEvent` - Contains the value of Tools (tool-Type), the Entity that dealt the damage, and the Player in question
 
 This event checks if the player damaged an Entity:
+
 `PlayerDamageEntityEvent` - Contains the value of Tools (tool-Type), the Entity that dealt the damage, and the Player in question
 
 This event checks if a player catches a Fish:
+
 `PlayerFishingEvent` - Contains the value of Tools (tool-Type), the Material that was fished (e.g COD, TROPICAL_FISH), and the Player in question
 
 This event is triggered when a player hoes a Block:
+
 `PlayerHoeBlockEvent` - Contains the value of Tools (tool-Type), the Material that was hoed (e.g DIRT, COARSE_DIRT), and the Player in question
 
 This event is triggered when points are added to a player:
+
 `PointsAddedEvent` - Contains the UUID of the player and the amount of points added
 
 This event is triggered when points are removed from a player:
+
 `PointsRemovedEvent` - Contains the UUID of the player and the amount of points added
