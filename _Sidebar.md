@@ -2,7 +2,7 @@
 ***
 ### Using PointsCore:
  - [Basic Setup](https://github.com/marcangeloh/PointsCore/wiki/Basic-Setup)
- - Adding a specific point directly
+ - [Adding a specific point directly](https://github.com/marcangeloh/PointsCore/wiki/Basic-Setup/#alternate-way-to-add-points)
  - Using the multiplier
 ***
 ### Custom Events:
