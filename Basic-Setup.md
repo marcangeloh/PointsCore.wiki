@@ -29,7 +29,7 @@ And removing them:
   }
 ```
 
-**Alternate Way to add points:**
+###**Alternate Way to add points:**
 Adding points to a certain points class:
 ```
   public void getSpecificPoints() {
