@@ -13,3 +13,7 @@
  - [PointsAddedEvent/PointsRemovedEvent](https://github.com/marcangeloh/PointsCore/wiki/Custom-Events/#the-available-events)
 ***
 ### Sending a message as PointsCore
+***
+### List of plugins using PointsCore:
+ - How to add my plugin to this list?
+ - The List of plugins that uses PointsCore
