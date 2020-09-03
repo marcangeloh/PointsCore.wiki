@@ -54,3 +54,16 @@ Adding points to a certain points class:
 `pickaxePoints`,
 `rangedWeaponPoints`,
 `shovelPoints`.
+
+### **Adding a Point Multiplier:**
+
+All you have to do is add a player to the multiplier map, to do so you may need 2 pieces of data,
+either a Date and a double (for the end-time and the amount to multiply by), or a string representation
+of the date such as "7d2h3m5s" and a double.
+
+The hashmap can be accessed through the playerPoints instance as well:
+```
+//The following line will give the player a 2.0 multiplier for 7 days 2 hours, 3 minutes and 5 seconds
+playerPoints.multiplierMap.putIfAbsent(player.getUniqueId(), new CooldownUtil("7d2h3m5s", 2.0));'``
+
+That should be it!
