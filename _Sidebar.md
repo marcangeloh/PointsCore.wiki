@@ -1,7 +1,7 @@
 ### [Placeholders for PAPI](https://github.com/marcangeloh/PointsCore/wiki/Placeholders-for-PlaceholderAPI-(PAPI))
 ***
 ### Using PointsCore:
- - Basic setup
+ - [Basic Setup](https://github.com/marcangeloh/PointsCore/wiki/Basic-Setup)
  - Adding a specific point directly
  - Using the multiplier
 ***
