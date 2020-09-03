@@ -1,3 +1,5 @@
+### **Basic Setup:**
+
 To setup PointsCore you need to do the following:
   * Check if PointsCore is enabled on the server
   * Create an instance of Points Core
