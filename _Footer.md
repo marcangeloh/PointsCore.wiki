@@ -12,7 +12,7 @@
  - [PlayerHoeBlockEvent](https://github.com/marcangeloh/PointsCore/wiki/Custom-Events/#the-available-events)
  - [PointsAddedEvent/PointsRemovedEvent](https://github.com/marcangeloh/PointsCore/wiki/Custom-Events/#the-available-events)
 ***
-### Sending a message as PointsCore
+### [Sending a message as PointsCore](https://github.com/marcangeloh/PointsCore/wiki/Sending-a-Message-as-PointsCore:)
 ***
 ### List of plugins using PointsCore:
  - How to add my plugin to this list?
