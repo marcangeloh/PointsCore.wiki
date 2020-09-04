@@ -14,6 +14,6 @@
 ***
 ### Sending a message as PointsCore
 ***
-### List of plugins using PointsCore:
- - How to add my plugin to this list?
- - The List of plugins that uses PointsCore
+### [List of plugins using PointsCore:](https://github.com/marcangeloh/PointsCore/wiki/Plugins-using-PointsCore)
+ - [How to add my plugin to this list?](https://github.com/marcangeloh/PointsCore/wiki/Plugins-using-PointsCore)
+ - [The List of plugins that uses PointsCore](https://github.com/marcangeloh/PointsCore/wiki/Plugins-using-PointsCore)
